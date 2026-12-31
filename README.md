@@ -91,7 +91,12 @@ Instagram and TikTok are intended channels for sharing development and finding i
 
 ## Getting started with the project
 
-This repository currently contains this overview. Project planning documents and selected third-party reference materials exist in the working project files but have **not yet been uploaded here**.
+Start with the two engineering documents:
+
+- [Software plan](SOFTWARE.md) — requirements, proposed architecture, tools, shared-state behavior, and acceptance tests.
+- [Hardware plan](HARDWARE.md) — display requirements, processor decisions, prototype BOM, budget, and bring-up sequence.
+
+These are planning documents; application source and hardware design files have not yet been added. Other business planning documents and selected third-party references remain in the working project files.
 
 For the first engineering session:
 
