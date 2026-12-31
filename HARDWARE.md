@@ -1,6 +1,6 @@
 # Digi-Terrarium — Hardware
 
-[Project overview](README.md) · [Software](SOFTWARE.md)
+[Project overview](README.md) · [Software](SOFTWARE.md) · [Parts and links](PARTS.md)
 
 **Status:** Planning and testing. Final parts have not been selected.  
 **Updated:** December 31, 2026
@@ -31,13 +31,6 @@ STM32, ESP32-S3, and Raspberry Pi are options we have discussed. None has been c
 | Reflected-image effect | Could make the pet appear to float inside the box | An illusion rather than a transparent screen; needs optical testing |
 
 These are options to investigate, not accepted changes to the product.
-
-## Budget
-
-- **Prototype goal:** about $200 total for both boxes, with flexibility.
-- **Possible selling price:** about $80 per pair, still an idea to test.
-
-Actual costs are unknown. Include the complete working screen, electronics, enclosure, power supplies, and delivery when comparing options. A prototype budget does not establish a profitable selling price.
 
 ## Next steps
 
