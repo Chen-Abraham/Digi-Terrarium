@@ -9,7 +9,9 @@
 
 Two small terrarium-style boxes, one for each partner. Both show the same shared digital pet.
 
-The display goal is a **transparent OLED touchscreen around the size of an iPhone 14 screen**. We will decide what is practical after comparing supplier quotes and customer feedback.
+For the prototype targeted before **March 10, 2027**, aim for a **conventional color display around 6.1 inches** per box. We are provisionally treating 6.1 inches as the diagonal measurement.
+
+Transparent OLED is deferred until after this milestone. Touch is still desired; no specific display or controller board has been selected.
 
 ## Main parts
 
@@ -23,6 +25,8 @@ STM32, ESP32-S3, and Raspberry Pi are options we have discussed. None has been c
 
 ## Display options
 
+**Current priority:** find an available conventional display near the 6.1-inch target with a supported controller and, ideally, touch. The earlier 4.3-inch option is smaller than this target. Transparent displays and reflected-image experiments below are future research, not dependencies for March.
+
 | Option | Benefit | Tradeoff |
 |---|---|---|
 | Phone-sized transparent touchscreen | Closest to the original vision | Price, availability, and compatibility still need checking |
@@ -30,7 +34,7 @@ STM32, ESP32-S3, and Raspberry Pi are options we have discussed. None has been c
 | Regular color touchscreen | Lets us test touch and colorful pet graphics | Not transparent |
 | Reflected-image effect | Could make the pet appear to float inside the box | An illusion rather than a transparent screen; needs optical testing |
 
-These are options to investigate, not accepted changes to the product.
+The larger conventional display is the current prototype direction. Exact parts and dimensions still need checking.
 
 ## Next steps
 
