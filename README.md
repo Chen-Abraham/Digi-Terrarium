@@ -23,7 +23,8 @@ The experience should be easy to return to during an ordinary day. We are explor
 | Internet synchronization | Pet state stays consistent across different locations | Architecture and live testing pending |
 | Couple activities | Shared activities contribute to pet care | Activity and reward rules still being defined |
 | Companion app | Personalize the pet and each device's appearance | Planned; platform and scope undecided |
-| Transparent touchscreen | Display the digital world on a transparent OLED with touch interaction | Desired direction; panel, touch integration, cost, and drivers unverified |
+| Prototype display | Aim for a conventional color display around 6.1 inches | Target for the March 10, 2027 prototype; exact panel unselected |
+| Transparent touchscreen | Explore a see-through display for a future version | Deferred until after the March prototype milestone |
 | Color personalization | Customize screen colors and visual effects | Planned |
 | Bluetooth connectivity | Connect with a phone or desktop for a role such as setup or interaction | Exact role undecided |
 | Spotify sharing | Explore sending music to a partner's Spotify experience | Feasibility and commercial integration unverified |
@@ -32,7 +33,9 @@ Bluetooth would provide a nearby connection. Communication between distant partn
 
 ## Display and hardware vision
 
-The current display goal is a **transparent OLED touchscreen approximately the size of an iPhone 14 display**, integrated into a small terrarium-style enclosure.
+For the prototype targeted before **March 10, 2027**, aim for a **conventional color display around 6.1 inches** in each terrarium. Screen size is provisionally interpreted as the diagonal measurement; exact dimensions remain to be confirmed.
+
+Transparent OLED is deferred until after this milestone. Touch remains desired, with the exact panel and controller still to be selected. This is a prototype target, not a product release date.
 
 This is a design goal rather than a selected component. Before choosing hardware, we need to establish:
 
