@@ -82,11 +82,11 @@ Instagram and TikTok are intended channels for sharing development and finding i
 
 ## Getting started with the project
 
-Start with the two engineering documents:
+Explore the hardware and software folders:
 
-- [Software plan](SOFTWARE.md) — requirements, proposed architecture, tools, shared-state behavior, and acceptance tests.
-- [Hardware plan](HARDWARE.md) — display requirements, processor decisions, components, and first-build steps.
-- [Parts and links](PARTS.md) — hardware candidates, supplier pages, and setup resources.
+- [Software plan](software/README.md) — requirements, proposed architecture, tools, shared-state behavior, and acceptance tests.
+- [Hardware plan](hardware/README.md) — display requirements, processor decisions, components, and first-build steps.
+- [Parts and links](hardware/PARTS.md) — hardware candidates, supplier pages, and setup resources.
 
 These are planning documents; application source and hardware design files have not yet been added. Other business planning documents and selected third-party references remain in the working project files.
 
