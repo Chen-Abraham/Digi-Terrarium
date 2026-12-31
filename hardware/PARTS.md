@@ -6,7 +6,11 @@
 
 A shortlist of hardware candidates discussed so far. Nothing here has been selected or ordered. Confirm compatibility and availability with the supplier before purchasing.
 
-## Transparent display candidates
+## Current prototype priority
+
+Aim for a conventional color display around **6.1 inches** for the prototype before **March 10, 2027**. Diagonal sizing is a working assumption. A matching panel has not yet been shortlisted or selected. Touch remains desired. The 4.3-inch board linked below is an earlier smaller comparison, not a match for the new size target.
+
+## Future research: transparent display candidates
 
 | Part | Link | Notes |
 |---|---|---|
