@@ -68,7 +68,7 @@ A prior browser prototype guide explored **TypeScript, Vite, and Supabase**. Tha
 | 3. Establish hardware feasibility | Compare display assemblies and bring up sample hardware | Documented costs, compatible interfaces, and measured display/touch behavior |
 | 4. Build a physical pair | Integrate display, input, connectivity, power, and enclosure | Two working devices with reliable setup and reconnection |
 | 5. Run a small pilot | Observe voluntary use by real couples | Both-partner participation, reliability results, support effort, and feedback |
-| 6. Evaluate a commercial launch | Refine manufacturing, pricing, fulfillment, and support | Sustainable costs, customer demand, and launch readiness |
+| 6. Evaluate a commercial launch | Refine manufacturing, fulfillment, and support | Sustainable costs, customer demand, and launch readiness |
 
 These phases are a proposed sequence, not delivery commitments.
 
@@ -78,15 +78,6 @@ The goal is to develop a product people want to buy **and continue using**.
 
 Early work will test whether a physical shared terrarium adds enough value beyond existing calls, messages, relationship apps, and shared-pet apps. Interest in the concept alone will not establish demand.
 
-Current planning targets:
-
-| Item | Initial target | Meaning |
-|---|---|---|
-| Minimum prototype | Approximately **$200 total for the pair**, with flexibility | A prototype goal, not an established manufacturing cost |
-| Potential retail price | Approximately **$80 per pair** | An initial hypothesis to test, not a confirmed offer |
-
-A viable selling price must account for both devices, assembly, packaging, delivery, payment fees, returns, warranty, ongoing service, support, and customer acquisition. These costs have not yet been established.
-
 Instagram and TikTok are intended channels for sharing development and finding interested couples. Concept visuals and simulated demonstrations will be clearly labeled, and product claims will follow verified progress.
 
 ## Getting started with the project
@@ -94,7 +85,8 @@ Instagram and TikTok are intended channels for sharing development and finding i
 Start with the two engineering documents:
 
 - [Software plan](SOFTWARE.md) — requirements, proposed architecture, tools, shared-state behavior, and acceptance tests.
-- [Hardware plan](HARDWARE.md) — display requirements, processor decisions, prototype BOM, budget, and bring-up sequence.
+- [Hardware plan](HARDWARE.md) — display requirements, processor decisions, components, and first-build steps.
+- [Parts and links](PARTS.md) — hardware candidates, supplier pages, and setup resources.
 
 These are planning documents; application source and hardware design files have not yet been added. Other business planning documents and selected third-party references remain in the working project files.
 
